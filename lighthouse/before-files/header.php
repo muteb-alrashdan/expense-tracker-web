@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= $pageTitle ?> - Expense Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Expense Tracker</h1>
+    <?php if (isset($_SESSION["user_id"])): ?>
+        <nav>
+            <span><?= htmlspecialchars($_SESSION["username"]) ?></span>
+            <a href="logout.php">Logout</a>
+        </nav>
+    <?php endif; ?>
+</header>
+<main>

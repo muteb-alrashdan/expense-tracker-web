@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="Arial" font-size="15" fill="#333" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1200" height="860" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">1. Login</text>
+<rect x="20" y="40" width="560" height="370" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="20" y="40" width="560" height="40" fill="#ddd" stroke="#666" stroke-width="1.5"/>
+<text x="28" y="65.0" text-anchor="start">Logo: Expense Tracker</text>
+<text x="170" y="130" font-size="22" font-weight="bold">Login</text>
+<text x="170" y="165" font-size="15" font-weight="normal">Username</text>
+<rect x="170" y="172" width="260" height="34" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="170" y="232" font-size="15" font-weight="normal">Password</text>
+<rect x="170" y="239" width="260" height="34" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="170" y="295" width="260" height="36" fill="#bbb" stroke="#666" stroke-width="1.5"/>
+<text x="300.0" y="318.0" text-anchor="middle">Login</text>
+<text x="170" y="360" font-size="13" font-weight="normal">Error message area</text>
+<text x="620" y="30" font-size="18" font-weight="bold">2. Dashboard (list)</text>
+<rect x="620" y="40" width="560" height="370" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="620" y="40" width="560" height="40" fill="#ddd" stroke="#666" stroke-width="1.5"/>
+<text x="628" y="65.0" text-anchor="start">Logo: Expense Tracker</text>
+<text x="1040" y="66" font-size="13" font-weight="normal">user | Logout</text>
+<rect x="640" y="95" width="165" height="60" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="648" y="130.0" text-anchor="start">Budget</text>
+<rect x="817" y="95" width="165" height="60" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="825" y="130.0" text-anchor="start">Spent</text>
+<rect x="994" y="95" width="165" height="60" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="1002" y="130.0" text-anchor="start">Remaining</text>
+<rect x="640" y="170" width="220" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="648" y="191.0" text-anchor="start">Monthly budget [   ]</text>
+<rect x="870" y="170" width="70" height="32" fill="#bbb" stroke="#666" stroke-width="1.5"/>
+<text x="905.0" y="191.0" text-anchor="middle">Save</text>
+<rect x="640" y="215" width="130" height="32" fill="#bbb" stroke="#666" stroke-width="1.5"/>
+<text x="705.0" y="236.0" text-anchor="middle">Add expense</text>
+<rect x="640" y="260" width="100" height="32" fill="#eee" stroke="#666" stroke-width="1.5"/>
+<text x="648" y="281.0" text-anchor="start">Date</text>
+<rect x="740" y="260" width="160" height="32" fill="#eee" stroke="#666" stroke-width="1.5"/>
+<text x="748" y="281.0" text-anchor="start">Title</text>
+<rect x="900" y="260" width="100" height="32" fill="#eee" stroke="#666" stroke-width="1.5"/>
+<text x="908" y="281.0" text-anchor="start">Category</text>
+<rect x="1000" y="260" width="70" height="32" fill="#eee" stroke="#666" stroke-width="1.5"/>
+<text x="1008" y="281.0" text-anchor="start">Amount</text>
+<rect x="1070" y="260" width="90" height="32" fill="#eee" stroke="#666" stroke-width="1.5"/>
+<text x="1078" y="281.0" text-anchor="start">Actions</text>
+<rect x="640" y="292" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="740" y="292" width="160" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="900" y="292" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1000" y="292" width="70" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1070" y="292" width="90" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="1078" y="313.0" text-anchor="start">Edit | Del</text>
+<rect x="640" y="324" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="740" y="324" width="160" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="900" y="324" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1000" y="324" width="70" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1070" y="324" width="90" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="1078" y="345.0" text-anchor="start">Edit | Del</text>
+<rect x="640" y="356" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="740" y="356" width="160" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="900" y="356" width="100" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1000" y="356" width="70" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="1070" y="356" width="90" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="1078" y="377.0" text-anchor="start">Edit | Del</text>
+<text x="20" y="460" font-size="18" font-weight="bold">3. Add / Edit expense</text>
+<rect x="20" y="470" width="560" height="370" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="20" y="470" width="560" height="40" fill="#ddd" stroke="#666" stroke-width="1.5"/>
+<text x="28" y="495.0" text-anchor="start">Logo: Expense Tracker</text>
+<text x="170" y="535" font-size="15" font-weight="normal">Title</text>
+<rect x="170" y="542" width="260" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="170" y="593" font-size="15" font-weight="normal">Amount (SAR)</text>
+<rect x="170" y="600" width="260" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="170" y="651" font-size="15" font-weight="normal">Category (drop-down)</text>
+<rect x="170" y="658" width="260" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="170" y="709" font-size="15" font-weight="normal">Date (date picker)</text>
+<rect x="170" y="716" width="260" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="170" y="778" width="260" height="34" fill="#bbb" stroke="#666" stroke-width="1.5"/>
+<text x="300.0" y="800.0" text-anchor="middle">Save</text>
+<text x="170" y="832" font-size="13" font-weight="normal">Cancel link</text>
+<text x="760" y="460" font-size="18" font-weight="bold">4. Dashboard on phone</text>
+<rect x="760" y="470" width="300" height="370" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="760" y="470" width="300" height="40" fill="#ddd" stroke="#666" stroke-width="1.5"/>
+<text x="768" y="495.0" text-anchor="start">Logo: Expense Tracker</text>
+<rect x="775" y="522" width="270" height="44" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="783" y="549.0" text-anchor="start">Budget</text>
+<rect x="775" y="574" width="270" height="44" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="783" y="601.0" text-anchor="start">Spent</text>
+<rect x="775" y="626" width="270" height="44" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="783" y="653.0" text-anchor="start">Remaining</text>
+<rect x="775" y="682" width="270" height="32" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="783" y="703.0" text-anchor="start">Monthly budget + Save</text>
+<rect x="775" y="722" width="130" height="30" fill="#bbb" stroke="#666" stroke-width="1.5"/>
+<text x="840.0" y="742.0" text-anchor="middle">Add expense</text>
+<rect x="775" y="764" width="270" height="62" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="783" y="800.0" text-anchor="start">Table (scrolls sideways)</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmZGI1OWJjYy1iMmJhLTQ1MjItODc1Mi02NjNjZDNkMTczNTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCOdG5fOQEZvyUi/DexuT7gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiYTdhNmI2Mi1kNWEyLTRiMTAtYTExNy01Y2UwMjAwM2Y2ZmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoc63GVb5cda2OzXfkAXZECwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggf8IcJdpF/LOs2yLBVjeG0rLzpCU2cHzPDZSKmIUggiekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBs8P9wEE4A8pU/k5r7og54AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICIhvlaCbTZ2dsIQKN5qeSvij30cssVUTRHSfBkeZ2aeZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR0bZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZkYjU5YmNjLWIyYmEtNDUyMi04NzUyLTY2M2NkM2QxNzM1NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg4NDI4MWFhLTkzYzQtNDU3Ni1hOTk0LWFjYTFjYjczYTM5ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB/whwl2kX8s6zbIsFWN4bSsvOkJTZwfM8NlIqYhSCCJ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWA0VYpk10GaUUWnhWQ6Lp44yUphtY9O3hxREWhhHMaCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCzVmbmzdZMdF18mdbHN9UXo47pk/zJi77LyB6v8QKDd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFhT9HSkaMMDMjYxPPC6hn5ujUgi9IbwoUmosUaKft4F2NFtlJ0jaLcrebxWZo4HbTzwsccgoqSfZGKgb0mUfb8=</c2pa:manifest></metadata></svg>
