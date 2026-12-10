@@ -1,4 +1,4 @@
 <?php
 require_once __DIR__ . "/../business/auth.php";
-logout();
+session_destroy();
 header("Location: login.php");

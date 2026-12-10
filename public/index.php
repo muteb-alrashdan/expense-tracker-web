@@ -2,42 +2,33 @@
 require_once __DIR__ . "/../business/auth.php";
 require_once __DIR__ . "/../business/expense_logic.php";
 requireLogin();
-$userId = $_SESSION["user_id"];
+$uid = $_SESSION["user_id"];
 
-// Save the monthly budget
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $newBudget = $_POST["budget"];
-    if (is_numeric($newBudget) && $newBudget >= 0 && $newBudget <= 1000000) {
-        updateBudget($userId, $newBudget);
-    }
+if ($_POST) { // save the monthly budget
+    $new = $_POST["budget"];
+    if (is_numeric($new) && $new >= 0 && $new <= 1000000) updateBudget($uid, $new);
     header("Location: index.php");
     exit;
 }
-
-$expenses = selectExpenses($userId);
-$budget = getBudget($userId);
+$expenses = selectExpenses($uid);
+$budget = getBudget($uid);
 $spent = monthTotal($expenses);
-$remaining = $budget - $spent;
-
 $pageTitle = "My Expenses";
 include "header.php";
 ?>
 <h2>This month</h2>
 <div class="summary">
-    <div class="card">Budget<strong><?= number_format($budget, 2) ?> SAR</strong></div>
-    <div class="card">Spent<strong><?= number_format($spent, 2) ?> SAR</strong></div>
-    <div class="card">Remaining<strong class="<?= $remaining < 0 ? "over" : "" ?>"><?= number_format($remaining, 2) ?> SAR</strong></div>
+    <?php foreach (["Budget" => $budget, "Spent" => $spent, "Remaining" => $budget - $spent] as $name => $value): ?>
+        <div class="card"><?= $name ?><strong class="<?= $value < 0 ? "over" : "" ?>"><?= number_format($value, 2) ?> SAR</strong></div>
+    <?php endforeach; ?>
 </div>
-
 <form method="post" class="inline">
     <label for="budget">Monthly budget</label>
     <input type="number" id="budget" name="budget" min="0" step="0.01" value="<?= $budget ?>" required>
     <button type="submit">Save</button>
 </form>
-
 <h2>Expenses</h2>
 <p><a class="button" href="expense_form.php">Add expense</a></p>
-
 <div class="table-box">
 <table>
     <tr><th>Date</th><th>Title</th><th>Category</th><th>Amount</th><th>Actions</th></tr>
@@ -58,7 +49,5 @@ include "header.php";
     <?php endforeach; ?>
 </table>
 </div>
-<?php if (count($expenses) == 0): ?>
-    <p>No expenses yet.</p>
-<?php endif; ?>
+<?php if (!$expenses) echo "<p>No expenses yet.</p>"; ?>
 <?php include "footer.php"; ?>

@@ -1,10 +1,14 @@
 <?php
-// Data layer: database connection (default XAMPP settings)
-function getConnection() {
-    static $conn = null; // keep one connection open for the whole request
-    if ($conn == null) {
-        $conn = new mysqli("localhost", "root", "", "expense_tracker");
-        $conn->set_charset("utf8mb4");
+// Data layer: one connection, and one function that runs any query safely
+function query($sql, ...$values) {
+    static $db = null;
+    if (!$db) {
+        $db = new mysqli("localhost", "root", "", "expense_tracker");
+        $db->set_charset("utf8mb4");
     }
-    return $conn;
+    $stmt = $db->prepare($sql);
+    if ($values) $stmt->bind_param(str_repeat("s", count($values)), ...$values);
+    $stmt->execute();
+    $result = $stmt->get_result();
+    return $result ? $result->fetch_all(MYSQLI_ASSOC) : [];
 }
