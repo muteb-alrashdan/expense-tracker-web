@@ -1,42 +1,22 @@
-// Client-side validation
-function value(id) {
-    return document.getElementById(id).value.trim();
-}
-
-function showError(event, message) {
-    event.preventDefault();
-    document.getElementById("error").textContent = message;
-}
-
-var loginForm = document.getElementById("loginForm");
-if (loginForm) {
-    loginForm.addEventListener("submit", function (event) {
-        if (value("username") === "" || value("password") === "") {
-            showError(event, "Please enter your username and password.");
+// Client-side validation: show the first missing field's message
+function validate(formId, rules) {
+    document.getElementById(formId)?.addEventListener("submit", function (event) {
+        for (const [name, message] of Object.entries(rules)) {
+            const value = this.elements[name].value.trim();
+            if (value === "" || (name === "amount" && value <= 0)) {
+                event.preventDefault();
+                document.getElementById("error").textContent = message;
+                return;
+            }
         }
     });
 }
-
-var expenseForm = document.getElementById("expenseForm");
-if (expenseForm) {
-    expenseForm.addEventListener("submit", function (event) {
-        if (value("title") === "") {
-            showError(event, "Please enter a title.");
-        } else if (value("amount") === "" || Number(value("amount")) <= 0) {
-            showError(event, "Amount must be greater than 0.");
-        } else if (value("category") === "") {
-            showError(event, "Please choose a category.");
-        } else if (value("expense_date") === "") {
-            showError(event, "Please choose a date.");
-        }
-    });
-}
-
-var deleteForms = document.querySelectorAll(".delete-form");
-deleteForms.forEach(function (form) {
-    form.addEventListener("submit", function (event) {
-        if (!confirm("Delete this expense?")) {
-            event.preventDefault();
-        }
-    });
+const loginMessage = "Please enter your username and password.";
+validate("loginForm", { username: loginMessage, password: loginMessage });
+validate("expenseForm", {
+    title: "Please enter a title.",
+    amount: "Amount must be greater than 0.",
+    category: "Please choose a category.",
+    expense_date: "Please choose a date."
 });
+document.querySelectorAll(".delete-form").forEach(f => f.onsubmit = () => confirm("Delete this expense?"));
